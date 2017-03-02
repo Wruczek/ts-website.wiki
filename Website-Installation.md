@@ -27,8 +27,7 @@ This is a short tutorial on installing ts-website.
     - `.php` files served without extension
     - Error pages changed to custom ones
   2. Change path to error pages
-  3. Edit `.htaccess` files, uncomment line number 19 (remove "#")
-  4. Change `enablehta` in `config.php` to `true`
+  3. Change `enablehta` in `config.php` to `true`
 
 ### Choose a installation method:
 - [Normal installation](#normal-installation) - easier but slower
