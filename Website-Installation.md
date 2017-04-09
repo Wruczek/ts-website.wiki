@@ -13,7 +13,7 @@ This is a short tutorial on installing ts-website.
 ### Recommended configuration
 - We recommend using PHP 7 with nginx or Apache
 
-`sudo apt-get install php7.0 php7.0-curl php7.0-gd php7.0-cli php7.0-mysql php-xml php7.0-mbstring`
+`sudo apt-get install php7.0 php7.0-curl php7.0-gd php7.0-cli php7.0-mysql php7.0-xml php7.0-mbstring`
 
 ### Recommended web server configuration
 **Apache**:
