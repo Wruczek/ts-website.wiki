@@ -1,5 +1,5 @@
 Welcome to the official English ts-website wiki!<br>
-[Klick hier](../%5BDE%5D-Startseite) für das Deutsche Wiki
+[Klick hier](../wiki/%5BDE%5D-Startseite) für das Deutsche Wiki
 
 Contents:
 * [Website Installation](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Website-Installation)
