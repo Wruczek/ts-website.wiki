@@ -7,35 +7,35 @@
 
 [![Website screenshot](http://i.imgur.com/9UZV6NG.png)](http://imgur.com/a/RUSi2)
 
-<p align="center"><a href="http://imgur.com/a/RUSi2">More screenshots</a></p>
+<p align="center"><a href="http://imgur.com/a/RUSi2">Mehr Screenshots</a></p>
 
 <p align="center">
-<b>Need help? <a href="https://telegram.me/tswebsite">Join our telegram group</a></b> for news, announcements, help and general chat about ts-website.
+<b>Brauchst du Hilfe? <a href="https://telegram.me/tswebsite_de">Komm in unsere Telegram Gruppe</a></b> Für News, Ankündigungen, Hilfe uns allgemeinen Smalltalk über ts-website.
 </p>
 
 <br>
 
-**ts-website** - free website for your TeamSpeak 3 server<br>
+**ts-website** - gratis Webseite für deinen Teamspeak Server<br>
 
 #### Useful links
 - [Demo](https://ts.wruczek.tech/)
-- [Installation instructions](https://github.com/Wruczek/ts-website/wiki/Website-Installation)
-- [Wiki](https://github.com/Wruczek/ts-website/wiki)
-- [Report Issues / Suggestions](https://github.com/Wruczek/ts-website/issues/new)
-- **[ts-website Telegram group](https://telegram.me/tswebsite) - help, announcements, and general chat**
+- [Installations Anleitung](https://github.com/Wruczek/ts-website/wiki/%5BDE%5D-Installation-von-ts-website)
+- [Wiki](https://github.com/Wruczek/ts-website/wiki/%5BDE%5D-Startseite)
+- [Bug Reports und Verbesserungsvorschläge](https://github.com/Wruczek/ts-website/issues/new)
+- **[ts-website Telegram Gruppe](https://telegram.me/tswebsite_de) - Hilfe, Ankündigungen und Smalltalk**
 
 #### Main Features
-- News page, dynamic server status, admin list with status, server viewer, ban list and rules page
-- Multiple languages with auto-detection for default language
-- PHP 7.0, Apache 2 and nginx support
-- Modern and responsive design
+- News Seite, Dynamischer Serverstatus, Adminliste mit Status, Server Viewer, Bann Liste und Regeln
+- Mehrere Sprachen, sowie eine Automatische Sprachenerkennung
+- PHP 7.0, Apache 2 und nginx Support
+- Modernes und Responsives Design
 - Caching
-- Free and Open source, under MIT license
+- Gratis und Open source, unter der MIT Lizenz
 
-### Other stuff
-I am happy to take any programming-related requests, add additional features or modify the code to suit your needs for a small donation :) I am experienced at Java, PHP, HTML, CSS, Javascript, SQL, server configurations ect.
+### Anderes Zeug
+Ich freue mich Verbesserungsvorschläge zu bekommen, sowie für eine Kleine Spende extra Funktionen hinzuzufügen, sowie die Seite auf ihre Wünsche anzupassen. Ich experimentiere mit Java, PHP, HTML, CSS, Javascript, SQL und Server Konfiguationen
 
-For business enquiries only: **wruczekk** at **gmail.com**, for anything else please join our [Telegram group](https://t.me/ts-website).
+Für Geschäftliche Anfragen: **wruczekk** at **gmail.com** (Ausschließlich Englisch und Polnisch, only English and Polish), für alles andere kannst du unserer [Telegram Gruppe](https://t.me/ts-website_de) beitreten.
 
 <br><br>
 <p align="center">
