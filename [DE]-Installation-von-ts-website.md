@@ -18,7 +18,7 @@ Empfohlene Konfiguration des Webservers
 Apache!
   1. Aktivieren Sie[.htaccess-Unterstützung](http://stackoverflow.com/a/22526144)
   2. Aktiviere mod_rewrite: (`sudo a2enmod rewrite && sudo service apache2 restart`)
-  3. Dateien `. htaccess` editieren, Zeile 19 auskommentieren ("#" entfernen)
+  3. Dateien `.htaccess` editieren, Zeile 19 auskommentieren ("#" entfernen)
   4. Benennen Sie `enablehta` in `config.php` in `true` um
 
 **nginx**:
