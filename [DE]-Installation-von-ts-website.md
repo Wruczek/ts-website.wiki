@@ -12,7 +12,7 @@ Unterstützung für ``utf8_encode`` aktiviert
 
 Empfohlene Konfiguration
 Wir empfehlen PHP 7 mit nginx zu verwenden: <br>
-`sudo apt-get install nginx php7.0-fpm php7.0-curl php7.0-mbstring php7.0-json php7.0-mysql php7.0-tokenizer`
+`sudo apt-get install nginx php7.0-fpm php7.0-curl php7.0-mbstring php7.0-json php7.0-mysql php7.0-xml`
 
 Empfohlene Konfiguration des Webservers
 Apache!
