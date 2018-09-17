@@ -17,14 +17,14 @@
 
 **ts-website** - gratis Webseite für deinen Teamspeak Server<br>
 
-#### Useful links
+#### Nützliche links
 - [Demo](https://ts.wruczek.tech/)
 - [Installations Anleitung](https://github.com/Wruczek/ts-website/wiki/%5BDE%5D-Installation-von-ts-website)
 - [Wiki](https://github.com/Wruczek/ts-website/wiki/%5BDE%5D-Startseite)
 - [Bug Reports und Verbesserungsvorschläge](https://github.com/Wruczek/ts-website/issues/new)
 - **[ts-website Telegram Gruppe](https://telegram.me/tswebsite_de) - Hilfe, Ankündigungen und Smalltalk**
 
-#### Main Features
+#### Haupt Elemente
 - News Seite, Dynamischer Serverstatus, Adminliste mit Status, Server Viewer, Bann Liste und Regeln
 - Mehrere Sprachen, sowie eine Automatische Sprachenerkennung
 - PHP 7.0, Apache 2 und nginx Support
