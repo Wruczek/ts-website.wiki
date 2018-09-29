@@ -14,3 +14,4 @@
 [Polski]([PL]-Instalacja)
 -------
 - [Instalacja]([PL]-Instalacja)
+- [[1.x] Informacje dotyczące aktualizacji świątecznej]([PL]-[1.x]-Informacje-dotyczące-aktualizacji-świątecznej)
