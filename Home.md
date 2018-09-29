@@ -1,5 +1,5 @@
 ## Welcome to the official English ts-website wiki!<br>
-[Klick hier](../wiki/%5BDE%5D-Startseite) für das Deutsche Wiki
+[Klick hier](../wiki/%5BDE%5D-Startseite) für das Deutsche Wiki<br>
 [Kliknij tutaj](../wiki/%5BPL%5D-Strona-startowa) aby przejść do Polskiej Wiki
 
 Contents:
