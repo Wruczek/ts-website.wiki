@@ -11,7 +11,7 @@
 - [Private Verzeichnisse sichern]([DE]-Private-Verzeichnisse-sichern)
 - [[1.x] Infomation über das Weihnachtsdesign]([DE]-[1.x]-Infomation-über-das-Weihnachtsdesign)
 
-[Polski]([PL]-Instalacja)
+[Polski]([PL]-Strona-startowa)
 -------
 - [Instalacja]([PL]-Instalacja)
 - [[1.x] Informacje dotyczące aktualizacji świątecznej]([PL]-[1.x]-Informacje-dotyczące-aktualizacji-świątecznej)
