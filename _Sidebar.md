@@ -10,3 +10,7 @@
 - [Installation]([DE]-Installation-von-ts-website)
 - [Private Verzeichnisse sichern]([DE]-Private-Verzeichnisse-sichern)
 - [[1.x] Infomation über das Weihnachtsdesign]([DE]-[1.x]-Infomation-über-das-Weihnachtsdesign)
+
+[Polski]([PL]-Instalacja)
+-------
+- [Instalacja]([PL]-Instalacja)
