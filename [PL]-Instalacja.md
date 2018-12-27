@@ -55,6 +55,12 @@ Zainstaluj kilka dodatkowych pakietów PHP:
 ```
 sudo apt-get install php-mbstring php-curl
 ```
+Stwórz bazę danych:
+```
+sudo mysql
+CREATE DATABASE ts-website;
+exit
+```
 
 #### Instalacja TS-website
 
