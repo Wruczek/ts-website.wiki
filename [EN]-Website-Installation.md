@@ -22,8 +22,8 @@
 <details><summary>Show / hide</summary>
 
 1. Download the latest version from the [releases page](https://github.com/Wruczek/ts-website/releases)
-2. Transfer it to the web directory
-3. Unzip it
+2. Unzip it
+3. Transfer it to the web directory
 4. Open your browser and navigate to TS-website, proceed with installation
 </details>
 
