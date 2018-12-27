@@ -1,4 +1,4 @@
-**Jest to krótka instalacji TS-website 2.0**
+**Jest to krótka instrukcja instalacji TS-website 2.0**
 
 ### Wymagania
 <details><summary>Pokaż / ukryj</summary>
