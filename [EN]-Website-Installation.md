@@ -84,7 +84,7 @@ sudo chown www-data:www-data -R ts-website
 
 #### That's it!
 Visit your website in web browser again to start the installation process.
-If you have installed TS-website in a sub-directory, remember to visit `http://your-server/sub-directory`
+If you have installed TS-website in a sub-directory, remember to visit `http://your-server/ts-website`
 
 Have fun!
 
