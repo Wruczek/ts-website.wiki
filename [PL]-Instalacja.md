@@ -3,7 +3,7 @@
 ### Wymagania
 <details><summary>Pokaż / ukryj</summary>
 
-#### Generalne:
+#### Ogólne:
 - Hosting www, VPS lub serwer dedykowany z zainstalowanym Apache lub nginx
 - Dostęp do serwera (za pośrednictwem SSH lub FTP)
 - Klient FTP
@@ -22,17 +22,17 @@
 <details><summary>Pokaż/ ukryj</summary>
 
 1. Pobierz najnowszą wersję z [releases page](https://github.com/Wruczek/ts-website/releases)
-2. Rozpakuj to
-3. Przenieś go do katalogu stron
+2. Rozpakuj
+3. Przenieś go do katalogu WWW
 4. Otwórz przeglądarkę i przejdź do TS-website, kontynuuj instalację
 </details>
 
 ---
 
-### Wersja dla bałwanów - krok po kroku z poleceniami
+### Wersja dla bałwanów - krok po kroku z komendami
 <details><summary>Pokaż / ukryj</summary>
 
-Jest to prosty samouczek z poleceniami dla bałwanów.
+Jest to prosty samouczek z pokazanymi komendami dla bałwanów.
 
 Czego będziesz potrzebować:
 - Czysty serwer VPS z systemem Ubuntu 16.04 lub nowszym
@@ -46,7 +46,7 @@ sudo apt-get install unzip
 ```
 
 #### Instalowanie serwera WWW, PHP i bazy danych
-Wykonaj wspaniały tutorial od DigitalOcean.
+Podążaj za tutorialem od DigitalOcean.
 - [Tutorial dla Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-in-ubuntu-16-04)
 - [Tutorial dla Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-ubuntu-18-04)
 
@@ -56,7 +56,7 @@ Zainstaluj kilka dodatkowych pakietów PHP:
 sudo apt-get install php-mbstring php-curl
 ```
 
-#### Instalowanie TS-website
+#### Instalacja TS-website
 
 1. Udaj się do [releases page](https://github.com/Wruczek/ts-website/releases) i skopiuj link do najnowszego wydania zip ([tak jak tutaj](https://i.imgur.com/vEnVn1s.png))
 2. Wybierz, w jaki sposób chcesz zainstalować TS-website:
@@ -66,7 +66,7 @@ sudo apt-get install php-mbstring php-curl
 ```
 cd /var/www
 sudo rm -r html
-sudo wget paste_the_release_zip_link_here
+sudo wget wklej_link_do_release_tutaj
 sudo unzip ts-website-release*.zip
 sudo rm ts-website-release*.zip
 mv ts-website html
@@ -76,15 +76,15 @@ sudo chown www-data:www-data -R html
 #### W podkatalogu (na przykład https://wruczek.tech/ts-website)
 ```
 cd /var/www/html
-sudo wget paste_the_release_zip_link_here
+sudo wget wklej_link_do_release_tutaj
 sudo unzip ts-website-release*.zip
 sudo rm ts-website-release*.zip
 sudo chown www-data:www-data -R ts-website
 ```
 
-#### To jest to!
+#### Gotowe!
 Ponownie odwiedź swoją stronę w przeglądarce internetowej, aby rozpocząć proces instalacji.<br>
-Jeśli masz zainstalowaną TS-website w podkatalogu, pamiętaj, aby odwiedzić `http://your-server/ts-website`
+Jeśli zainstalowałeś TS-website w podkatalogu, odwiedź `http://twoj-serwer/ts-website`
 
 Baw się dobrze!
 
