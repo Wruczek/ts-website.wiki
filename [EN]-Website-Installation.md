@@ -65,6 +65,7 @@ sudo
 **This will remove everything from the `html` folder!**
 ```
 cd /var/www
+sudo rm -r html
 sudo wget paste_the_release_zip_link_here
 sudo unzip ts-website-release*.zip
 sudo rm ts-website-release*.zip
