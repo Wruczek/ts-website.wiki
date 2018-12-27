@@ -100,7 +100,7 @@ Have fun!
 
 ### Assigner config format
 <details><summary>Show / hide</summary>
-Until the admin panel is released, use this as a format in the config:
+Until the admin panel is released, use this as a template example for the assigner:
 
 ```json
 [
