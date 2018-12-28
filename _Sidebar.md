@@ -7,7 +7,7 @@
 [Deutsch]([DE]-Startseite)
 -------
 - [Readme | Liesmich]([DE]-Readme-|-Liesmich-[2.x])
-- [Private Verzeichnisse sichern]([DE]-Private-Verzeichnisse-sichern-[2.x])
+- [Private Verzeichnisse sichern]([DE]-Private-Verzeichnisse-sichern)
 - [Installation]([DE]-Installation-von-ts-website-[2.x])
 - [Archiv (ts-website 1.x)]([DE]-Archiv)
 
