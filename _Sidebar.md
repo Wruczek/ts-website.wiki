@@ -5,9 +5,9 @@
 
 [Deutsch]([DE]-Startseite)
 -------
-- [Readme | Liesmich]([DE]-Readme-|-Liesmich)
-- [Installation]([DE]-Installation-von-ts-website)
-- [Private Verzeichnisse sichern]([DE]-Private-Verzeichnisse-sichern)
+- [Readme | Liesmich [1.0]]([DE]-Readme-|-Liesmich-[1.0])
+- [Installation [1.0]]([DE]-Installation-von-ts-website-[1.0])
+- [Private Verzeichnisse sichern [1.0]]([DE]-Private-Verzeichnisse-sichern-[1.0])
 
 [Polski]([PL]-Strona-startowa)
 -------
