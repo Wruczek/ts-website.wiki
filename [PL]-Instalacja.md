@@ -19,7 +19,7 @@
 ---
 
 ### Jak zainstalować stronę TS-website 2 - w skrócie
-<details><summary>Pokaż/ ukryj</summary>
+<details><summary>Pokaż / ukryj</summary>
 
 1. Pobierz najnowszą wersję z [releases page](https://github.com/Wruczek/ts-website/releases)
 2. Rozpakuj
