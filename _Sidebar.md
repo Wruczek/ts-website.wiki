@@ -6,11 +6,10 @@
 
 [Deutsch]([DE]-Startseite)
 -------
-- [Readme | Liesmich [1.0]]([DE]-Readme-|-Liesmich-[1.0])
-- [Installation [1.0]]([DE]-Installation-von-ts-website-[1.0])
-- [Private Verzeichnisse sichern [1.0]]([DE]-Private-Verzeichnisse-sichern-[1.0])
-- [Readme | Liesmich [2.x]]([DE]-Readme-|-Liesmich-[2.x])
-- [Installation [2.x]]([DE]-Installation-von-ts-website-[2.x])
+- [Readme | Liesmich]([DE]-Readme-|-Liesmich-[2.x])
+- [Private Verzeichnisse sichern]([DE]-Private-Verzeichnisse-sichern-[2.x])
+- [Installation]([DE]-Installation-von-ts-website-[2.x])
+- [Archiv (ts-website 1.x)]([DE]-Archiv)
 
 [Polski]([PL]-Strona-startowa)
 -------
