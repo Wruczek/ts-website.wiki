@@ -15,4 +15,5 @@
 [Polski]([PL]-Strona-startowa)
 -------
 - [Instalacja]([PL]-Instalacja)
+- [Zabezpieczanie folderu "private"](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Zabezpieczanie-folderu-%22private%22)
 - [Archiwum (ts-website 1.x)](https://github.com/Wruczek/ts-website/wiki/%5BPL%5D-Archiwum)
