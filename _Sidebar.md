@@ -2,6 +2,7 @@
 -------
 - [Website Installation]([EN]-Website-Installation)
 - [Securing private directory]([EN]-Securing-private-directory)
+- [Archive (ts website 1.0)](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Archive-(ts-website-1.0))
 
 [Deutsch]([DE]-Startseite)
 -------
