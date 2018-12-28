@@ -2,7 +2,7 @@
 
 Zawartość:
 * [Instalacja](https://github.com/Wruczek/ts-website/wiki/%5BPL%5D-Instalacja)
-* [Zabezpieczanie folderu "private"](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Zabezpieczanie-folderu-%22private%22)
+* [Zabezpieczanie folderu "private"](https://github.com/Wruczek/ts-website/wiki/%5BPL%5D-Zabezpieczanie-folderu-%22private%22)
 
 Każdy, kto ma konto GitHub, może edytować to wiki i zrób to! Nowa treść i języki są zawsze mile widziane.
 
