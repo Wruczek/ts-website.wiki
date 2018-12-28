@@ -15,3 +15,4 @@
 [Polski]([PL]-Strona-startowa)
 -------
 - [Instalacja]([PL]-Instalacja)
+- [Archiwum (ts-website 1.x)](https://github.com/Wruczek/ts-website/wiki/%5BPL%5D-Archiwum)
