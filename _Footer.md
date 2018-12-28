@@ -1,0 +1,1 @@
+(c) 2016 - 2018 by [Wruczek](https://github.com/Wruczek) and [Contributors](https://github.com/Wruczek/ts-website/graphs/contributors) - Wiki Translation in English by [Wruczek](https://github.com/Wruczek), German by [derrobin154](https://github.com/derrobin154) and Polish by [toster234](https://github.com/toster234)
