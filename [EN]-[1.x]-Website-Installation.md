@@ -1,3 +1,4 @@
+**This is an outdated tutorial for ts-website 1.x**
 This is a short tutorial on installing TS-website.
 
 ### Requirements
