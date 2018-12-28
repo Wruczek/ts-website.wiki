@@ -1,6 +1,6 @@
-### [This wiki page is outdated. Please refer to the English version.](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Website-Installation)
+### [This wiki page is outdated. Please refer to the English version.](https://github.com/Wruczek/ts-website/wiki/[DE]-Installation-von-ts-website-[2.x])
 
-Dies ist eine kurze Anleitung zur Installation der TS-Website. Kompatibel mit TS-Website 1. x und 2. x Versionen.
+Dies ist eine kurze Anleitung zur Installation der TS-Website. Kompatibel mit TS-Website 1.x.
 
 ### Anforderungen
 #### Allgemeines:
@@ -52,4 +52,4 @@ Installation mit Shell-Zugriff
 
 ***
 
-##### Inspiriert von der [Piwik](http://piwik.org/docs/) Dokumentation
+##### Inspiriert von der [Piwik](http://piwik.org/docs/) Dokumentation, übersetzt ins Deutsche von [derrobin154](https://github.com/derrobin154)
