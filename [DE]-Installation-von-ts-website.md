@@ -1,3 +1,5 @@
+### [This wiki page is outdated. Please refer to the English version.](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Website-Installation)
+
 Dies ist eine kurze Anleitung zur Installation der TS-Website. Kompatibel mit TS-Website 1. x und 2. x Versionen.
 
 ### Anforderungen
