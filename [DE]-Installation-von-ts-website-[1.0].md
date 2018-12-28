@@ -1,5 +1,3 @@
-### [This wiki page is outdated. Please refer to the English version.](https://github.com/Wruczek/ts-website/wiki/[DE]-Installation-von-ts-website-[2.x])
-
 Dies ist eine kurze Anleitung zur Installation der TS-Website. Kompatibel mit TS-Website 1.x.
 
 ### Anforderungen
