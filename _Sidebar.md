@@ -14,4 +14,4 @@
 
 [Polski]([PL]-Strona-startowa)
 -------
-- [Instalacja [2.x]]([PL]-Instalacja-[2.x])
+- [Instalacja]([PL]-Instalacja)
