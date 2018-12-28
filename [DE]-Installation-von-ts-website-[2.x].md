@@ -132,3 +132,4 @@ Solange das Admin Panel noch in Entwicklung ist, nutze bitte diese Vorlage für 
 ]
 ```
 </details>
+Übersetztes Handbuch aus dem Englischen (https://github.com/Wruczek/ts-website/wiki/[EN]-Website-Installation) ins Deutsche von [derrobin154](https://github.com/derrobin154)
