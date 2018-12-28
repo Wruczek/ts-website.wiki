@@ -34,7 +34,7 @@
 
 Das ist ein einfaches Tutorial zum Installieren von TS Website mit einer Kommandozeile
 
-Was du dafür brauchst.:
+Was du dafür benötigst:
 - Frisch aufgesetzten vServer mit Ubuntu 16.04 oder höher
 - SSH Zugang auf den Server und das SSH Programm Putty
 
