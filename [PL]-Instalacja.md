@@ -99,7 +99,7 @@ Baw się dobrze!
 
 ---
 
-### Format konfiguracji Assignera
+### Szablon konfiguracji Assignera
 <details><summary>Pokaż / ukryj</summary>
 Do momentu wypuszczenia panelu administracyjnego użyj tego szablonu jako przykład konfiguracji assignera:
 
