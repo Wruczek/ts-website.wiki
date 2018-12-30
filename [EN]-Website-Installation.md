@@ -6,7 +6,7 @@
 #### General:
 - A web server, shared hosting or dedicated server running Apache or nginx
 - Access to your web server (via shell or FTP)
-- A FTP Client
+- A FTP Client (not needed if you are going with the "dummy" method)
 
 #### Minimal
 - PHP 5.6 version or greater
