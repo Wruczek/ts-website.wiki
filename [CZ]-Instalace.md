@@ -21,7 +21,7 @@
 ### Jak nainstalovat TS-website 2 - ve zkratce
 <details><summary>Zobrazit / skrýt</summary>
 
-1. Stáhni si nejnovější verzi z [releases page](https://github.com/Wruczek/ts-website/releases)
+1. Stáhni si nejnovější verzi ze [stránek vydání](https://github.com/Wruczek/ts-website/releases)
 2. Rozbal ji
 3. Nahraj ji na web
 4. Otevři webový prohlížeč a naviguj ke TS-website, proběhne instalace
@@ -39,7 +39,7 @@ Co budeš potřebovat:
 - SSH přístup k serveru ("putty")
 
 #### Příprava systému
-Aktualizce "apt" a získání některých nezbytných balíčků
+Aktualizace "apt" a získání některých nezbytných balíčků
 ```
 sudo apt-get update
 sudo apt-get install unzip
@@ -55,7 +55,7 @@ Nainstalujte potřebné přídavné PHP balíčky:
 ```
 sudo apt-get install php-mbstring php-curl
 ```
-Create a database:
+Vytvořte databázi:
 ```
 sudo mysql
 CREATE DATABASE ts-website;
@@ -67,8 +67,8 @@ exit
 1. Jdi na [stránky vydání](https://github.com/Wruczek/ts-website/releases) a zkopíruj adresu nejnovějšího vydání v zipu ([nějak takhle](https://i.imgur.com/vEnVn1s.png))
 2. Vyber si, jak bys rád TS-website nainstaloval:
 
-#### In a root folder (for example https://wruczek.tech)
-**This will remove everything from the `html` folder!**
+#### Do kořenového adresáře (root) (například https://wruczek.tech)
+**Veškerý obsah složky `html` bude odstraněn!**
 ```
 cd /var/www
 sudo rm -r html
@@ -79,7 +79,7 @@ mv ts-website html
 sudo chown www-data:www-data -R html
 ```
 
-#### In a sub-directory (for example https://wruczek.tech/ts-website)
+#### Do podadresáře (například https://wruczek.tech/ts-website)
 ```
 cd /var/www/html
 sudo wget paste_the_release_zip_link_here
