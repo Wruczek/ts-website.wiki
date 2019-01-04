@@ -2,7 +2,7 @@
 
 Obsah:
 * [Instalace](https://github.com/Wruczek/ts-website/wiki/%5BCZ%5D-Instalace)
-* [Zabezpečení složky "private"](https://github.com/Wruczek/ts-website/wiki/)
+* [Zabezpečení složky "private"](https://github.com/Wruczek/ts-website/wiki/%5BCZ%5D-Zabezpečení-složky-"private")
 
 Každý, kdo má GitHub účet, může tuhle wiki editovat, také to, prosím, udělejte! Nový obsah a jazyk je vždycky vítán.
 
