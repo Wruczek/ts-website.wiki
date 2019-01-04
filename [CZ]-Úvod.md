@@ -1,7 +1,7 @@
-## Vítej v oficiální české ts-website wiki!<br>
+## Vítej na oficiální české ts-website wiki!<br>
 
 Obsah:
-* [Instalace](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Website-Installation)
-* [Zabezpečení složky "private"](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Securing-private-directory)
+* [Instalace](https://github.com/Wruczek/ts-website/wiki/)
+* [Zabezpečení složky "private"](https://github.com/Wruczek/ts-website/wiki/)
 
-Každý, kdo má GutHub účet, může tuhle wiki editovat, také to, prosím, udělejte! Nový obsah a jazyk je vždycky vítán.
+Každý, kdo má GitHub účet, může tuhle wiki editovat, také to, prosím, udělejte! Nový obsah a jazyk je vždycky vítán.
