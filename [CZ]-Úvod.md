@@ -1,7 +1,7 @@
 ## Vítej na oficiální české ts-website wiki!<br>
 
 Obsah:
-* [Instalace](https://github.com/Wruczek/ts-website/wiki/)
+* [Instalace](https://github.com/Wruczek/ts-website/wiki/%5BCZ%5D-Instalace)
 * [Zabezpečení složky "private"](https://github.com/Wruczek/ts-website/wiki/)
 
 Každý, kdo má GitHub účet, může tuhle wiki editovat, také to, prosím, udělejte! Nový obsah a jazyk je vždycky vítán.
