@@ -1,4 +1,4 @@
-It's very important to isolate the `private` directory from your visitors. In this guide you can learn how to secure it with your web server.
+V tomto návodu se dozvíte, jak zabránit nežádoucím osobám přístupu ke složce `private`, jedná se o velice důležitý krok.
 
 - [Nginx](#)
 - [Apache](#)
