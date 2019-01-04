@@ -5,3 +5,7 @@ Obsah:
 * [Zabezpečení složky "private"](https://github.com/Wruczek/ts-website/wiki/)
 
 Každý, kdo má GitHub účet, může tuhle wiki editovat, také to, prosím, udělejte! Nový obsah a jazyk je vždycky vítán.
+
+***
+
+##### Wiki do češtiny přeložil [flw55](https://github.com/flw55)
