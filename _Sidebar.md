@@ -19,6 +19,6 @@
 
 [Česky]([CZ]-Úvod)
 -------
-- [Instalace]([CZ]-Instalacja)
+- [Instalace]([CZ]-Instalace)
 - [Zabezpečení složky "private"](https://github.com/Wruczek/ts-website/wiki/)
 - [Archiv (ts-website 1.x)](https://github.com/Wruczek/ts-website/wiki/)
