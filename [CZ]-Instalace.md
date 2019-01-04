@@ -4,15 +4,15 @@
 <details><summary>Zobrazit / skrýt</summary>
 
 #### Hlavní:
-- Webový server, sdílený hosting nebo dedikovaný server bežící na Apache nebo nginx
+- Webový server, sdílený hosting nebo dedikovaný server, na kterém běží na Apache nebo nginx
 - Přístup k webovému serveru (přes shell nebo FTP)
 - FTP Klienta
 
-#### Minimální
+#### Minimální:
 - Verze PHP 5.6 nebo vyšší
 - Aktivní doplňky: `mbstring`, `json`, `pdo_mysql`, `curl`
 
-#### Doporučená konfigurace
+#### Doporučená konfigurace:
 - Ubuntu 16.04+, PHP 7.0+, nginx
 </details>
 
@@ -29,7 +29,7 @@
 
 ---
 
-### Verze pro méně zdatné - krok za krokem s příkazy
+### Jak nainstalovat TS-website 2 - krok za krokem s příkazy
 <details><summary>Zobrazit / skrýt</summary>
 
 Tohle je jednoduchý návod s příkazy pro méně zdatné jedince.
@@ -38,20 +38,20 @@ Co budeš potřebovat:
 - Čistý VPS server běžící na Ubuntu 16.04 nebo novější
 - SSH přístup k serveru ("putty")
 
-#### Preparing system
-Update apt and get some necessary packages
+#### Příprava systému
+Aktualizce "apt" a získání některých nezbytných balíčků
 ```
 sudo apt-get update
 sudo apt-get install unzip
 ```
 
-#### Installing web server, PHP and database
-Please follow DigitalOcean's great tutorial for this.
+#### Instalace webového serveru, PHP a databáze
+K tomuto poslouží skvělý návod od DigitalOcean.
 - [Tutorial for Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-in-ubuntu-16-04)
 - [Tutorial for Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-ubuntu-18-04)
 
-**After you get back:**
-Install some additional PHP packages:
+**Jakmile jste hotovi:**
+Nainstalujte potřebné přídavné PHP balíčky:
 ```
 sudo apt-get install php-mbstring php-curl
 ```
@@ -62,10 +62,10 @@ CREATE DATABASE ts-website;
 exit
 ```
 
-#### Installing TS-website
+#### Instalace TS-website
 
-1. Go to the [releases page](https://github.com/Wruczek/ts-website/releases) and copy the link to the latest release zip ([like this](https://i.imgur.com/vEnVn1s.png))
-2. Choose how would you like to install TS-website:
+1. Jdi na [stránky vydání](https://github.com/Wruczek/ts-website/releases) a zkopíruj adresu nejnovějšího vydání v zipu ([nějak takhle](https://i.imgur.com/vEnVn1s.png))
+2. Vyber si, jak bys rád TS-website nainstaloval:
 
 #### In a root folder (for example https://wruczek.tech)
 **This will remove everything from the `html` folder!**
@@ -88,19 +88,19 @@ sudo rm ts-website-release*.zip
 sudo chown www-data:www-data -R ts-website
 ```
 
-#### That's it!
-Visit your website in web browser again to start the installation process.<br>
-If you have installed TS-website in a sub-directory, remember to visit `http://your-server/ts-website`
+#### To je vše!
+Pro dokončení instalace navštiv znovu svůj web.<br>
+Pokud jsi TS-website instaloval do podadresáře, nezapomeň navštívit `http://your-server/ts-website`
 
-Have fun!
+Bav se!
 
 </details>
 
 ---
 
-### Assigner config format
+### Šablona pro konfiguraci Assigneru (ikonek)
 <details><summary>Zobrazit / skrýt</summary>
-Until the admin panel is released, use this as a template example for the assigner:
+Dokud není admin panel hotov, použij pro konfiguraci následující šablonu (v databázi, v ai_config - assignerconfig):
 
 ```json
 [
