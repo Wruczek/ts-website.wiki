@@ -132,3 +132,5 @@ Until the admin panel is released, use this as a template example for the assign
 ]
 ```
 </details>
+
+##### Přetlumočené instrukce z [anglické](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Website-Installation) verze na český překlad [flw55](https://github.com/flw55)
