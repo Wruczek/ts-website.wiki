@@ -1,6 +1,7 @@
 ## Welcome to the official English ts-website wiki!<br>
 [Klick hier](../wiki/%5BDE%5D-Startseite) für das Deutsche Wiki<br>
-[Kliknij tutaj](../wiki/%5BPL%5D-Strona-startowa) aby przejść do Polskiej Wiki
+[Kliknij tutaj](../wiki/%5BPL%5D-Strona-startowa) aby przejść do Polskiej Wiki<br>
+[Klikni zde](../wiki/%5BCZ%5D-Instalace) pro Českou Wiki
 
 Contents:
 * [Website Installation](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Website-Installation)
