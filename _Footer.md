@@ -1,0 +1,1 @@
+Wiki do češtiny přeložil [flw55](https://github.com/flw55)
