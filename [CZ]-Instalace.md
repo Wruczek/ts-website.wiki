@@ -1,6 +1,6 @@
-**This is a short tutorial on installing TS-website 2.0**
+**Tohle je krátký tutoriál, jak nainstalovat TS-website 2.0**
 
-### Requirements
+### Požadavky
 <details><summary>Show / hide</summary>
 
 #### General:
