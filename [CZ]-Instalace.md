@@ -47,15 +47,15 @@ sudo apt-get install unzip
 
 #### Instalace webového serveru, PHP a databáze
 K tomuto poslouží skvělý návod od DigitalOcean.
-- [Tutorial for Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-in-ubuntu-16-04)
-- [Tutorial for Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-ubuntu-18-04)
+- [Tutoriál pro Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-in-ubuntu-16-04)
+- [Tutoriál pro Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-ubuntu-18-04)
 
-**Jakmile jste hotovi:**
-Nainstalujte potřebné přídavné PHP balíčky:
+**Jakmile máš hotovo:**
+Nainstaluj potřebné přídavné PHP balíčky:
 ```
 sudo apt-get install php-mbstring php-curl
 ```
-Vytvořte databázi:
+Vytvoř databázi:
 ```
 sudo mysql
 CREATE DATABASE ts-website;
@@ -68,7 +68,7 @@ exit
 2. Vyber si, jak bys rád TS-website nainstaloval:
 
 #### Do kořenového adresáře (root) (například https://wruczek.tech)
-**Veškerý obsah složky `html` bude odstraněn!**
+**POZOR! Veškerý obsah složky `html` bude odstraněn!**
 ```
 cd /var/www
 sudo rm -r html
