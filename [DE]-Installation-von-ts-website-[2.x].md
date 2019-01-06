@@ -68,23 +68,21 @@ exit
 2. Suche dir einen Weg aus TS-Website zu installieren:
 
 #### Im Stammverzeichnis (Beispiel: https://wruczek.tech)
-**Das entfernt jegliche Dateien im `html` Verzeichnis!**
 ```
-cd /var/www
-sudo rm -r html
+cd /var/www/html
 sudo wget füge_den_release_zip_link_hier_ein
-sudo unzip ts-website-release*.zip
-sudo rm ts-website-release*.zip
-mv ts-website html
-sudo chown www-data:www-data -R html
+sudo unzip ts-website-*.zip
+sudo rm ts-website-*.zip
+sudo mv -v ts-website/* .
+sudo chown www-data:www-data -R .
 ```
 
 #### In einem Unterverzeichnis (Beispiel: https://wruczek.tech/ts-website)
 ```
 cd /var/www/html
 sudo wget füge_den_release_zip_link_hier_ein
-sudo unzip ts-website-release*.zip
-sudo rm ts-website-release*.zip
+sudo unzip ts-website-*.zip
+sudo rm ts-website-*.zip
 sudo chown www-data:www-data -R ts-website
 ```
 
