@@ -68,23 +68,21 @@ exit
 2. Wybierz, w jaki sposób chcesz zainstalować TS-website:
 
 #### W folderze głównym (na przykład https://wruczek.tech)
-**Spowoduje to usunięcie wszystkiego z folderu `html`!**
 ```
-cd /var/www
-sudo rm -r html
+cd /var/www/html
 sudo wget wklej_link_do_release_tutaj
-sudo unzip ts-website-release*.zip
-sudo rm ts-website-release*.zip
-mv ts-website html
-sudo chown www-data:www-data -R html
+sudo unzip ts-website-*.zip
+sudo rm ts-website-*.zip
+sudo mv -v ts-website/* .
+sudo chown www-data:www-data -R .
 ```
 
 #### W podkatalogu (na przykład https://wruczek.tech/ts-website)
 ```
 cd /var/www/html
 sudo wget wklej_link_do_release_tutaj
-sudo unzip ts-website-release*.zip
-sudo rm ts-website-release*.zip
+sudo unzip ts-website-*.zip
+sudo rm ts-website-*.zip
 sudo chown www-data:www-data -R ts-website
 ```
 
