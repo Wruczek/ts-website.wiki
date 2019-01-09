@@ -74,6 +74,7 @@ sudo wget paste_the_release_zip_link_here
 sudo unzip ts-website-*.zip
 sudo rm ts-website-*.zip
 sudo mv -v ts-website/* .
+sudo rmdir ts-website
 sudo chown www-data:www-data -R .
 ```
 
