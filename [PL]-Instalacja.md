@@ -94,6 +94,17 @@ Baw się dobrze!
 
 </details>
 
+---
+
+### Konfiguracja statusu administracji
+<details><summary>Pokaż / ukryj</summary>
+
+W konfiguracji, po prostu dodaj identyfikatory grup pod nazwą `adminstatus_groups`. Dodaj TYLKO przecinki między identyfikatorami (jest to JSON)
+Przykład:
+```json
+[6,59,23,40]
+```
+</details>
 
 ---
 
