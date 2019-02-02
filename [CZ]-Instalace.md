@@ -58,7 +58,7 @@ sudo apt-get install php-mbstring php-curl
 Vytvoř databázi:
 ```
 sudo mysql
-CREATE DATABASE ts-website;
+CREATE DATABASE tswebsite;
 exit
 ```
 
