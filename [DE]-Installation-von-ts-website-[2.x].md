@@ -58,7 +58,7 @@ sudo apt-get install php-mbstring php-curl
 Erstelle die Datenbank:
 ```
 sudo mysql
-CREATE DATABASE ts-website;
+CREATE DATABASE tswebsite;
 exit
 ```
 
