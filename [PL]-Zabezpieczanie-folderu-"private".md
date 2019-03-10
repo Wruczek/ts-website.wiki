@@ -72,4 +72,4 @@ Nie powinno być możliwości dostępu do tych adresów URL i wyświetlenia stro
 
 </details>
 
-##### Przetłumaczona instrukcja z [angielskiej](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Website-Installation) na polski przez [toster234](https://github.com/toster234)
+##### Przetłumaczona instrukcja z [angielskiej](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Securing-private-directory) na polski przez [toster234](https://github.com/toster234)
