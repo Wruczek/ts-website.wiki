@@ -63,7 +63,7 @@ Use Google
 ## Test it
 <details><summary>Show / hide</summary>
 
-You should not be able to access these URLs and see the error page<br>
+You should not be able to access these URLs, and see the error page<br>
 (Replace example.com with your TS-website address)
 
 - `example.com/private/` (root private dir)
