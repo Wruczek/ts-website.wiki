@@ -9,6 +9,7 @@
 - [Readme | Liesmich]([DE]-Readme-|-Liesmich-[2.x])
 - [Private Verzeichnisse sichern]([DE]-Private-Verzeichnisse-sichern)
 - [Installation]([DE]-Installation-von-ts-website-[2.x])
+- [Häufig auftretende Fehler]([DE]-Häufig-auftretende-Fehler)
 - [Archiv (ts-website 1.x)]([DE]-Archiv)
 
 [Polski]([PL]-Strona-startowa)
