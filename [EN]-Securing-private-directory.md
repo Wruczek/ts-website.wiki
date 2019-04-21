@@ -53,6 +53,29 @@ Now [test](#test-it) if everything is working.
 
 </details>
 
+## IIS
+<details><summary>Show / hide</summary>
+
+We don't have much experience with IIS, but this config was reported to work
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <system.webServer>
+        <rewrite>
+            <rules>
+                <rule name="Disable-Folder" stopProcessing="true">
+                    <match url="private\/(.+)" />
+                    <action type="CustomResponse" statusCode="403" subStatusCode="0" statusReason="Forbidden" statusDescription="Access Is Forbidden." />
+                </rule>
+            </rules>
+        </rewrite>
+    </system.webServer>
+</configuration>
+```
+
+</details>
+
 ## Other web servers
 <details><summary>Show / hide</summary>
 
