@@ -9,7 +9,7 @@
 - Klient FTP (niepotrzebne, jeśli używasz metody dla „baławnów”)
 
 #### Minimalne:
-- Wersja PHP 5.5 lub nowsza (Niedługo minimalna wersją będzie 7.0)
+- Wersja PHP 5.5 lub nowsza (Niedługo minimalną wersją będzie 7.0)
 - Włączone rozszerzenia: `mbstring`, `json`, `pdo_mysql`, `curl`
 
 #### Zalecana konfiguracja
