@@ -6,10 +6,10 @@
 #### Ogólne:
 - Hosting www, VPS lub serwer dedykowany z zainstalowanym Apache lub nginx
 - Dostęp do serwera (za pośrednictwem SSH lub FTP)
-- Klient FTP
+- Klient FTP (niepotrzebne, jeśli używasz metody dla „baławnów”)
 
 #### Minimalne:
-- Wersja PHP 5.5 lub nowsza
+- Wersja PHP 5.5 lub nowsza (Niedługo minimalna wersją będzie 7.0)
 - Włączone rozszerzenia: `mbstring`, `json`, `pdo_mysql`, `curl`
 
 #### Zalecana konfiguracja
