@@ -9,7 +9,7 @@
 - A FTP Client (not needed if you are going with the "dummy" method)
 
 #### Minimal
-- PHP 5.6 version or greater
+- PHP 5.6 version or greater (7.0+ required soon)
 - Enabled extensions: `mbstring`, `json`, `pdo_mysql`, `curl`
 
 #### Recommended configuration
