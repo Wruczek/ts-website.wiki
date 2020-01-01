@@ -39,7 +39,7 @@ Find your site file. By default it's `/etc/nginx/sites-available/default`. Open 
 Add the following code inside of the `server` block. Remember to adjust the relative path if needed!
 
 ```
-location /private {
+location ^~ /private {
   deny all;
 }
 ```
