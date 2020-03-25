@@ -55,9 +55,10 @@ Zainstaluj kilka dodatkowych pakietów PHP:
 ```
 sudo apt-get install php-mbstring php-curl
 ```
-Stwórz bazę danych:
+Get into MySQL: `sudo mysql` or `sudo mysql -u root -p`, provide your password.
+
+Create the database and quit MySQL:
 ```
-sudo mysql
 CREATE DATABASE tswebsite;
 exit
 ```
