@@ -9,11 +9,11 @@
 - Klient FTP (niepotrzebne, jeśli używasz metody dla „baławnów”)
 
 #### Minimalne:
-- Wersja PHP 5.5 lub nowsza (Niedługo minimalną wersją będzie 7.0)
+- PHP w wersji 7.2 lub nowszej
 - Włączone rozszerzenia: `mbstring`, `json`, `pdo_mysql`, `curl`
 
 #### Zalecana konfiguracja
-- Ubuntu 16.04+, PHP 7.0+, nginx
+- Ubuntu 18.04+, PHP 7.2+, nginx
 </details>
 
 ---
@@ -35,8 +35,8 @@
 Jest to prosty samouczek z pokazanymi komendami dla bałwanów.
 
 Czego będziesz potrzebować:
-- Czysty serwer VPS z systemem Ubuntu 16.04 lub nowszym
-- Dostęp SSH do serwera ("putty")
+- Czysty serwer VPS z systemem Ubuntu 18.04 lub nowszym (im nowsza wersja tym lepiej)
+- Dostęp do SSH ("putty")
 
 #### Przygotowanie systemu
 Zaktualizuj apt i uzyskaj niezbędne pakiety
@@ -47,11 +47,18 @@ sudo apt-get install unzip
 
 #### Instalowanie serwera WWW, PHP i bazy danych
 Podążaj za tutorialem od DigitalOcean.
-- [Tutorial dla Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-in-ubuntu-16-04)
-- [Tutorial dla Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-ubuntu-18-04)
+- [Tutorial for Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-ubuntu-18-04)
+- [Tutorial for Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu-20-04)
 
 **Następnie:**
-Zainstaluj kilka dodatkowych pakietów PHP:
+
+Sprawdź wersję PHP:
+```
+php -v
+```
+Musisz posiadać PHP w wersji 7.2 lub nowszej.
+
+Zainstaluj dodatkowe pakiety PHP:
 ```
 sudo apt-get install php-mbstring php-curl
 ```
