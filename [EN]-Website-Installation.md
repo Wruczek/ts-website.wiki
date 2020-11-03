@@ -35,7 +35,7 @@
 This is a simple tutorial with commands for dummies. 
 
 What will you need:
-- Clean VPS server running Ubuntu 16.04 or later
+- Clean VPS server running Ubuntu 18.04 or later (the newer version the better)
 - SSH access to the server ("putty")
 
 #### Preparing system
