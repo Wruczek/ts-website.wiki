@@ -9,11 +9,11 @@
 - A FTP Client (not needed if you are going with the "dummy" method)
 
 #### Minimal
-- PHP 5.6 version or greater (7.0+ required soon)
+- PHP 7.2 or greater
 - Enabled extensions: `mbstring`, `json`, `pdo_mysql`, `curl`
 
 #### Recommended configuration
-- Ubuntu 16.04+, PHP 7.0+, nginx
+- Ubuntu 18.04+, PHP 7.2+, nginx
 </details>
 
 ---
@@ -47,10 +47,17 @@ sudo apt-get install unzip
 
 #### Installing web server, PHP and database
 Please follow DigitalOcean's great tutorial for this.
-- [Tutorial for Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-in-ubuntu-16-04)
 - [Tutorial for Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-ubuntu-18-04)
+- [Tutorial for Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-ubuntu-20-04)
 
 **After you get back:**
+
+Check PHP version:
+```
+php -v
+```
+Your PHP version must be 7.2 or greater.
+
 Install some additional PHP packages:
 ```
 sudo apt-get install php-mbstring php-curl
