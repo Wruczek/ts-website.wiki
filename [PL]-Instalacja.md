@@ -151,4 +151,14 @@ Do momentu wypuszczenia panelu administracyjnego użyj tego szablonu jako przyk�
 ```
 </details>
 
+---
+
+### Hosting the font-end libraries yourself (no external dependencies)
+<details><summary>Show / hide</summary>
+
+You will need to find, download, and host the files yourself.
+
+Rough explanation can be found [here](https://github.com/Wruczek/ts-website/issues/185).
+</details>
+
 ##### Przetłumaczona instrukcja z [angielskiej](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Website-Installation) na polski przez [toster234](https://github.com/toster234)
