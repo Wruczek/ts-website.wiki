@@ -132,4 +132,14 @@ Solange das Admin Panel noch in Entwicklung ist, nutze bitte diese Vorlage für 
 ```
 </details>
 
+---
+
+### Hosting the font-end libraries yourself (no external dependencies)
+<details><summary>Show / hide</summary>
+
+You will need to find, download, and host the files yourself.
+
+Rough explanation can be found [here](https://github.com/Wruczek/ts-website/issues/185).
+</details>
+
 ##### Übersetztes Handbuch aus dem Englischen (https://github.com/Wruczek/ts-website/wiki/[EN]-Website-Installation) ins Deutsche von [derrobin154](https://github.com/derrobin154)
