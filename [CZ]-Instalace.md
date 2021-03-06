@@ -132,4 +132,14 @@ Dokud není admin panel hotov, použij pro konfiguraci následující šablonu (
 ```
 </details>
 
+---
+
+### Hosting the font-end libraries yourself (no external dependencies)
+<details><summary>Show / hide</summary>
+
+You will need to find, download, and host the files yourself.
+
+Rough explanation can be found [here](https://github.com/Wruczek/ts-website/issues/185).
+</details>
+
 ##### Přetlumočené instrukce z [anglické](https://github.com/Wruczek/ts-website/wiki/%5BEN%5D-Website-Installation) verze na český překlad [flw55](https://github.com/flw55)
