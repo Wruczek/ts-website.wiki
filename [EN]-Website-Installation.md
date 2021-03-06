@@ -152,3 +152,13 @@ Until the admin panel is released, use this as a template example for the assign
 ]
 ```
 </details>
+
+---
+
+### Hosting the font-end libraries yourself (no external dependencies)
+<details><summary>Show / hide</summary>
+
+You will need to find, download, and host the files yourself.
+
+Rough explanation can be found [here](https://github.com/Wruczek/ts-website/issues/185).
+</details>
