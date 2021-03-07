@@ -134,12 +134,12 @@ Solange das Admin Panel noch in Entwicklung ist, nutze bitte diese Vorlage für 
 
 ---
 
-### Hosting the font-end libraries yourself (no external dependencies)
-<details><summary>Show / hide</summary>
+### Selbst Hosting der Frontend Bibliotheken (keine externen Abhängigkeiten)
+<details><summary>Zeigen / Verbergen</summary>
 
-You will need to find, download, and host the files yourself.
+Du musst die Dateien selbst finden, herunterladen und hosten.
 
-Rough explanation can be found [here](https://github.com/Wruczek/ts-website/issues/185).
+Eine grobe Erklärung findest du [hier](https://github.com/Wruczek/ts-website/issues/185).
 </details>
 
 ##### Übersetztes Handbuch aus dem Englischen (https://github.com/Wruczek/ts-website/wiki/[EN]-Website-Installation) ins Deutsche von [derrobin154](https://github.com/derrobin154)
