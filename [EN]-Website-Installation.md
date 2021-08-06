@@ -121,6 +121,7 @@ In the config, simply add the group IDs under the `adminstatus_groups`. Add comm
 <details><summary>Show / hide</summary>
 
 Until the admin panel is released, use this as a template example for the assigner.
+
 Copy and paste it into the config table, under `assignerConfig`.
 
 ```json
