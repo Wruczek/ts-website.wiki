@@ -118,6 +118,7 @@ Przykład:
 
 ### Szablon konfiguracji Assignera
 <details><summary>Pokaż / ukryj</summary>
+
 Do momentu wypuszczenia panelu administracyjnego użyj tego szablonu jako przykład konfiguracji assignera.<br>
 Skopiuj i wklej to do tabeli config, w `assignerConfig`.
 
