@@ -120,8 +120,7 @@ In the config, simply add the group IDs under the `adminstatus_groups`. Add comm
 ### Assigner config format
 <details><summary>Show / hide</summary>
 
-Until the admin panel is released, use this as a template example for the assigner.
-
+Until the admin panel is released, use this as a template example for the assigner.<br>
 Copy and paste it into the config table, under `assignerConfig`.
 
 ```json
