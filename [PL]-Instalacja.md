@@ -10,6 +10,7 @@
 
 #### Minimalne:
 - PHP w wersji 7.2 lub nowszej
+- Serwer TeamSpeak 3.10.0 (build `1564054246`) lub nowszy
 - Włączone rozszerzenia: `mbstring`, `json`, `pdo_mysql`, `curl`
 
 #### Zalecana konfiguracja
@@ -82,6 +83,7 @@ sudo wget wklej_link_do_release_tutaj
 sudo unzip ts-website-*.zip
 sudo rm ts-website-*.zip
 sudo mv -v ts-website/* .
+sudo rmdir ts-website
 sudo chown www-data:www-data -R .
 ```
 
