@@ -9,7 +9,8 @@
 - A FTP Client (not needed if you are going with the "dummy" method)
 
 #### Minimal
-- PHP 7.2 or greater
+- PHP 7.2 or newer
+- TeamSpeak server 3.10.0 (build 1564054246) or newer
 - Enabled extensions: `mbstring`, `json`, `pdo_mysql`, `curl`
 
 #### Recommended configuration
