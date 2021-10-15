@@ -9,7 +9,7 @@
 - Klient FTP (niepotrzebne, jeśli używasz metody dla „baławnów”)
 
 #### Minimalne:
-- PHP w wersji 7.2 lub nowszej
+- PHP w wersji 7.2 - 7.4 (PHP 8 nie jest jeszcze wspierane)
 - Serwer TeamSpeak 3.10.0 (build `1564054246`) lub nowszy
 - Włączone rozszerzenia: `mbstring`, `json`, `pdo_mysql`, `curl`
 
