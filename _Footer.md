@@ -1,1 +1,1 @@
-TS-Website Wiki | German Translation by [derrobin154](https://github.com/derrobin154) | Polish Translation by [toster234](https://github.com/toster234) | Czech Translation by [flw55](https://github.com/flw55)
+TS-Website Wiki | German Translation by [derrobin154](https://github.com/derrobin154) | Polish Translation by [toster234](https://github.com/toster234) | Czech Translation by [flw55](https://github.com/flw55) | Hungarian Translation by [Aqua22](https://github.com/aqua22)
