@@ -23,3 +23,9 @@
 - [Instalace]([CZ]-Instalace)
 - [Zabezpečení složky "private"](https://github.com/Wruczek/ts-website/wiki/%5BCZ%5D-Zabezpečení-složky-"private")
 - [Archiv (ts-website 1.x)](https://github.com/Wruczek/ts-website/wiki/%5BCZ%5D-Archiv-(ts-website-1.x))
+
+[Hungarian]([HU]-Kezdőlap)
+-------
+- [Telepítése](https://github.com/Wruczek/ts-website/wiki/%5BHU%5D-Telep%C3%ADt%C3%A9s)
+- [Private könyvtár védelme](https://github.com/Wruczek/ts-website/wiki/%5BHU%5D-Private-k%C3%B6nyvt%C3%A1r-v%C3%A9delme)
+- [Archívum(ts website 1.x)](https://github.com/Wruczek/ts-website/wiki/%5BHU%5D-Arch%C3%ADvum-(ts-website-1.x))
