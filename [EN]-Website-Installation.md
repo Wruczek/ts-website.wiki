@@ -10,7 +10,7 @@
 
 #### Minimal
 - PHP 7.2 - 7.4 (PHP 8 is not yet supported)
-- Mysql 5.6-5.7 (Mysql 8 in not yet supported)
+- Mysql 5.6 - 5.7 (Mysql 8 in not yet supported)
 - TeamSpeak server 3.10.0 (build `1564054246`) or newer
 - Enabled extensions: `mbstring`, `json`, `pdo_mysql`, `curl`
 
